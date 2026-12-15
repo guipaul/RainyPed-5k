@@ -1,0 +1,7 @@
+*.zip
+*.tar.gz
+*.rar
+test/
+train/
+val/
+SHA256SUMS.txt
